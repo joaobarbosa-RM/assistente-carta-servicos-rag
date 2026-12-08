@@ -93,14 +93,6 @@ python avaliar.py --respostas      # gera as respostas e confere se têm os fato
 
 O arquivo `avaliacao/perguntas_exemplo.json` tem perguntas com o documento esperado e, quando dá, textos que a resposta precisa conter (por exemplo "5 anos"). Tem também perguntas fora do assunto, que precisam ser recusadas. O script mostra a porcentagem de acertos e lista o que errou, o que ajuda a ajustar a `SIMILARIDADE_MINIMA` e o tamanho dos trechos. Para os documentos reais, escreva as suas próprias perguntas num arquivo novo e use `--arquivo`.
 
-## Próximos passos
-
-- Reescrever a pergunta com o próprio modelo antes da busca (hoje só junto com a anterior quando é curta)
-- Combinar a busca por significado com busca por palavra-chave, que acha melhor números e siglas
-- Reordenar os trechos achados com um segundo modelo (reranking)
-- Guardar a página de cada trecho dos PDFs para citar "página 3"
-- Limitar a quantidade de perguntas por minuto
-
 ## Licença
 
 MIT
