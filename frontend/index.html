@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Assistente da Carta de Serviços</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <main class="consulta">
+        <div class="logo">
+            <img src="logo.svg" alt="" width="40" height="40">
+            <h1>Carta de Serviços</h1>
+        </div>
+
+        <form class="pergunta" id="pergunta">
+            <label for="texto">Qual é a sua dúvida?</label>
+            <textarea id="texto" maxlength="500" rows="3" placeholder="Ex.: Quais documentos preciso para pedir o serviço?" required></textarea>
+            <button type="submit" id="perguntar">Perguntar</button>
+        </form>
+
+        <section class="resposta" id="resposta" hidden aria-live="polite"></section>
+
+        <p class="rodape">Respostas geradas por IA só a partir dos documentos oficiais cadastrados. Confirme no canal oficial antes de agir.</p>
+    </main>
+
+    <script src="chat.js"></script>
+</body>
+</html>

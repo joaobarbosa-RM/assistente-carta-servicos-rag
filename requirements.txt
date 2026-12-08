@@ -1,0 +1,8 @@
+fastapi==0.165.0
+uvicorn==0.55.0
+sqlalchemy==2.1.9
+psycopg2-binary==2.9.13
+python-dotenv==1.2.4
+google-genai==3.6.1
+pypdf==7.2.0
+httpx==0.29.0

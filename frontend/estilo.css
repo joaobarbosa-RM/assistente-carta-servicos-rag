@@ -1,0 +1,200 @@
+:root {
+    --fundo: #eef2f6;
+    --superficie: #ffffff;
+    --texto: #1d2733;
+    --texto-suave: #6a7a8c;
+    --borda: #d9e0e8;
+    --azul: #1f5f99;
+    --azul-escuro: #174a77;
+    --bolha: #e8eef5;
+    --erro: #b3261e;
+    --ok: #2e7d4f;
+}
+
+* { box-sizing: border-box; margin: 0; }
+
+body {
+    font-family: system-ui, "Segoe UI", Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--texto);
+    min-height: 100vh;
+    background: var(--fundo);
+}
+
+button, input, textarea { font: inherit; color: inherit; }
+
+button {
+    background: var(--azul);
+    color: #fff;
+    border: 0;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+button:hover { background: var(--azul-escuro); }
+button:disabled { opacity: .5; cursor: default; }
+button.leve {
+    background: transparent;
+    color: inherit;
+    border: 1px solid currentColor;
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: normal;
+    white-space: nowrap;
+}
+button.leve:hover { background: rgba(255, 255, 255, .15); }
+
+input, textarea {
+    background: var(--superficie);
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    padding: 10px 14px;
+    outline: none;
+    width: 100%;
+}
+input:focus, textarea:focus { border-color: var(--azul); }
+
+.logo { display: flex; align-items: center; gap: 12px; }
+.logo h1 { font-size: 20px; line-height: 1.2; }
+.logo small { display: block; font-size: 13px; font-weight: normal; opacity: .85; }
+
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 20px;
+    background: var(--azul);
+    color: #fff;
+}
+
+
+/* consulta do cidadão */
+
+.consulta {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 48px 16px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.consulta .logo { color: var(--azul-escuro); }
+
+.pergunta {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: var(--superficie);
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(20, 40, 70, .10);
+}
+.pergunta label { font-size: 18px; font-weight: 600; }
+.pergunta textarea { resize: vertical; min-height: 80px; }
+.pergunta button { align-self: flex-end; }
+
+.resposta {
+    background: var(--superficie);
+    padding: 20px;
+    border-radius: 16px;
+    border-left: 4px solid var(--azul);
+    box-shadow: 0 4px 16px rgba(20, 40, 70, .08);
+}
+.resposta[hidden] { display: none; }
+.resposta .texto-resposta { white-space: pre-wrap; word-wrap: break-word; }
+.resposta.carregando { border-left-color: var(--borda); color: var(--texto-suave); }
+.resposta.sem-resposta { border-left-color: #c58b00; background: #fff8e6; }
+.resposta.sem-resposta p { margin-top: 4px; color: var(--texto-suave); }
+.resposta.erro { border-left-color: var(--erro); color: var(--erro); }
+
+.fontes {
+    margin-top: 14px;
+    padding-top: 10px;
+    border-top: 1px solid var(--borda);
+    font-size: 13px;
+}
+.fontes-titulo { display: block; font-weight: 600; color: var(--texto-suave); margin-bottom: 4px; }
+.fontes details { margin-top: 4px; }
+.fontes summary { cursor: pointer; color: var(--azul-escuro); }
+.fontes blockquote {
+    margin: 6px 0;
+    padding: 6px 10px;
+    border-left: 3px solid var(--azul);
+    background: var(--fundo);
+    white-space: pre-wrap;
+}
+.fontes a { color: var(--azul); }
+.fontes small { color: var(--texto-suave); }
+
+.aviso { font-size: 13px; color: var(--texto-suave); }
+.aviso.erro { color: var(--erro); }
+
+.rodape {
+    font-size: 12px;
+    text-align: center;
+    color: var(--texto-suave);
+}
+
+
+/* painel da equipe */
+
+body.pagina-painel { height: auto; min-height: 100vh; }
+.topo input { max-width: 240px; color: var(--texto); }
+
+.painel {
+    max-width: 900px;
+    margin: 24px auto;
+    padding: 0 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cartao {
+    background: var(--superficie);
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 16px rgba(20, 40, 70, .08);
+}
+.cartao h2 { font-size: 17px; margin-bottom: 12px; }
+.cartao .aviso { text-align: left; margin-top: 8px; }
+
+.documentos { list-style: none; padding: 0; }
+.documentos li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--borda);
+}
+.documentos li:last-child { border-bottom: 0; }
+.documentos small { display: block; color: var(--texto-suave); }
+button.perigo { color: var(--erro); }
+button.perigo:hover { background: #fbeaea; }
+
+.formulario { display: flex; flex-direction: column; gap: 10px; }
+.formulario.linha { flex-direction: row; }
+.formulario textarea { resize: vertical; }
+.formulario button { align-self: flex-start; }
+
+#resultado { display: flex; flex-direction: column; gap: 10px; margin-top: 12px; }
+.achado {
+    padding: 10px 14px;
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    opacity: .7;
+}
+.achado.passou { opacity: 1; border-color: var(--ok); }
+.achado-topo { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.achado .nota { font-size: 13px; color: var(--texto-suave); }
+.achado p { margin-top: 6px; font-size: 14px; white-space: pre-wrap; }
+
+@media (max-width: 640px) {
+    .consulta { padding-top: 24px; }
+    .topo { flex-wrap: wrap; }
+    .formulario.linha { flex-direction: column; }
+}

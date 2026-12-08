@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Painel da equipe</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body class="pagina-painel">
+    <header class="topo">
+        <div class="logo">
+            <img src="logo.svg" alt="" width="40" height="40">
+            <h1>Painel da equipe <small>Documentos e teste da busca</small></h1>
+        </div>
+        <input type="password" id="chave" placeholder="Chave da equipe" autocomplete="off">
+    </header>
+
+    <main class="painel">
+        <section class="cartao">
+            <h2>Documentos</h2>
+            <p class="aviso" id="aviso-lista">Digite a chave da equipe para ver os documentos.</p>
+            <ul class="documentos" id="documentos"></ul>
+        </section>
+
+        <section class="cartao">
+            <h2>Cadastrar documento</h2>
+            <form id="novo" class="formulario">
+                <input id="titulo" placeholder="Título (por exemplo: Cartão de estacionamento para idosos)" maxlength="200" required>
+                <input id="fonte" placeholder="Fonte (link do documento oficial, opcional)" maxlength="300">
+                <textarea id="texto" placeholder="Cole aqui o texto do documento" rows="8" required></textarea>
+                <button type="submit" id="salvar">Cadastrar</button>
+            </form>
+            <p class="aviso" id="aviso-novo" hidden></p>
+        </section>
+
+        <section class="cartao">
+            <h2>Testar a busca</h2>
+            <form id="busca" class="formulario linha">
+                <input id="pergunta" placeholder="Escreva uma pergunta para ver o que a busca acharia" maxlength="500" required>
+                <button type="submit">Buscar</button>
+            </form>
+            <p class="aviso" id="aviso-busca" hidden></p>
+            <div id="resultado"></div>
+        </section>
+    </main>
+
+    <script src="painel.js"></script>
+</body>
+</html>

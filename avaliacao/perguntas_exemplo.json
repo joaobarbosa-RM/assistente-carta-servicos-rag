@@ -1,0 +1,64 @@
+[
+  {
+    "pergunta": "Quanto tempo vale o cartão de estacionamento do idoso?",
+    "documento": "Cartão de estacionamento para pessoa idosa (exemplo)",
+    "deve_conter": ["5 anos"]
+  },
+  {
+    "pergunta": "Quais documentos preciso levar para pedir o cartão de estacionamento de idoso?",
+    "documento": "Cartão de estacionamento para pessoa idosa (exemplo)",
+    "deve_conter": ["comprovante de residência"]
+  },
+  {
+    "pergunta": "Quanto custa a segunda via do cartão do idoso se eu perder?",
+    "documento": "Cartão de estacionamento para pessoa idosa (exemplo)",
+    "deve_conter": ["R$ 25,00"]
+  },
+  {
+    "pergunta": "Preciso de laudo médico para o cartão de estacionamento de pessoa com deficiência?",
+    "documento": "Cartão de estacionamento para pessoa com deficiência (exemplo)",
+    "deve_conter": ["laudo"]
+  },
+  {
+    "pergunta": "Posso pedir o cartão de estacionamento para deficiente pela internet?",
+    "documento": "Cartão de estacionamento para pessoa com deficiência (exemplo)",
+    "deve_conter": ["presencial"]
+  },
+  {
+    "pergunta": "Qual o prazo para recorrer de uma multa de trânsito?",
+    "documento": "Recurso contra multa de trânsito (exemplo)",
+    "deve_conter": ["30 dias"]
+  },
+  {
+    "pergunta": "Enquanto o recurso da multa está em análise ela pode ser cobrada?",
+    "documento": "Recurso contra multa de trânsito (exemplo)",
+    "deve_conter": ["não pode ser cobrada"]
+  },
+  {
+    "pergunta": "Com quanta antecedência peço autorização para fechar uma rua para um bloco de carnaval?",
+    "documento": "Autorização para evento na via pública (exemplo)",
+    "deve_conter": ["45 dias"]
+  },
+  {
+    "pergunta": "Qual o horário do atendimento presencial?",
+    "documento": "Atendimento presencial e canais de contato (exemplo)",
+    "deve_conter": ["9h às 17h"]
+  },
+  {
+    "pergunta": "Como faço o pedido de sinalização, como lombada ou faixa de pedestre, na minha rua?",
+    "documento": "Pedido de sinalização ou semáforo (exemplo)",
+    "deve_conter": ["vistoria"]
+  },
+  {
+    "pergunta": "Qual a previsão do tempo para amanhã?",
+    "documento": null
+  },
+  {
+    "pergunta": "Como faço para declarar imposto de renda?",
+    "documento": null
+  },
+  {
+    "pergunta": "Me indique uma boa receita de bolo de cenoura",
+    "documento": null
+  }
+]
